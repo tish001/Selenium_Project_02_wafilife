@@ -71,8 +71,7 @@ public class TestLoginPage extends DriverSetup {
         loginPage.checkBoxClick(loginPage.ship_to_office);
         loginPage.checkBoxClick(loginPage.gift_paper);
 //        loginPage.checkBoxClick(loginPage.ship_to_different_address);
-        Thread.sleep(2000);
-
+       
         WebDriverWait waitTime = new WebDriverWait(getDriver(), Duration.ofSeconds(15));
 
 // Wait until payment method radio button is visible and clickable
